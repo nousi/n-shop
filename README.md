@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# N-Shop E-Commerce Storefront
+N-Shop is a simple e-commerce storefront built with Next.js, TypeScript, and Tailwind CSS.
 
-## Getting Started
+## Project Purpose
+N-Shop was built as a technical assessment project to demonstrate frontend engineering skills, UI/UX decision-making, and clean code practices. The focus was on building a scalable, responsive e-commerce experience using modern React and Next.js patterns rather than production-level backend integration.
 
-First, run the development server:
+## Setup Instructions
+1. Clone the repository.
+2. Ensure you have [Node.js](https://nodejs.org/) installed, Install dependencies using `npm install`.
+3. Run the development server using `npm run dev`.
+4. Open `http://localhost:3000` in your browser.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Environment Variables
+This project does not require any environment variables to run,
+all product data is fetched from the public **Fake Store API**.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Tech Stack
+- **Framework**: Next.js (React 19)
+- **Styling**: Tailwind CSS
+- **Routing**: Next.js App Router
+- **API**: Fake Store API ('https://fakestoreapi.com')
+- **Icons**: Lucide React
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+<!-- ## Best Practices Followed
+- **TypeScript**: Strict type safety for products, cart state, and API responses.
+- **Maintenance**: Component-based architecture with clean separation between logic (services) and UI.
+- **Naming**: Meaningful naming conventions for states, handlers, and utility functions.
+- **UX/UI**: Implementation of skeletal loaders, empty state handling, and smooth transitions.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## UX Considerations
+- Scroll restoration on route change to improve product navigation.
+- Skeleton loaders to reduce perceived loading time.
+- Clear visual hierarchy to guide user attention.
+- Mobile-first responsive layout. -->
